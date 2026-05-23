@@ -1,0 +1,6 @@
+{
+  "name": "Bolt Blitz: Lightning Adventure",
+  "description": "An educational reaction game for children featuring Bolt the robot. Challenges focus on hand-eye coordination, reaction speed, and dynamic observation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
